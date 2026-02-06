@@ -1,0 +1,17 @@
+{
+    // nastavitve za "VsCode Action Buttons by Seun LanLege" extension
+	// moras imeti tasks.json file z ustreznim taskom
+	"actionButtons": {
+		"defaultColor": "#ffffff",
+		"reloadButton": null, // "↻"
+		"commands": [
+			{
+				"name": "$(symbol-event) Flash STM32", //testing-run-icon
+				"useVsCodeApi": true,
+				"command": "workbench.action.tasks.runTask",
+				"args": ["Flash STM32"],
+				"tooltip": "Build and flash MCU",
+			},
+		],
+	},
+}
